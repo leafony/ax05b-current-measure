@@ -3,8 +3,8 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Through hole angled pin header, 1x04, 2.54mm pitch, 6mm pin length, single row")
-	(tags "Through hole angled pin header THT 1x04 2.54mm single row")
+	(descr "Straight 1x04 pin header, 2.54mm pitch, 6mm mating pins, solder tails laid flat on front pads")
+	(tags "straight pin header 1x04 2.54mm single row horizontal edge mount")
 	(property "Reference" "REF**"
 		(at 4.385 -2.27 0)
 		(layer "F.SilkS")
@@ -420,15 +420,15 @@
 		(uuid "6761d205-60a9-4fa4-b97a-fb233245a020")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Horizontal.step"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 1.5 0 0.275)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 -90 0)
 		)
 	)
 )

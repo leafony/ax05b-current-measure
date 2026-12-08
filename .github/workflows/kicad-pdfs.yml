@@ -43,7 +43,7 @@ jobs:
           BOARD: kicad/leafony-ax05b.kicad_pcb
         run: |
           for side in top bottom; do
-            kicad-cli pcb render --side "$side" --width 960 --height 960 --use-board-stackup-colors --zoom 0.9 \
+            kicad-cli pcb render --side "$side" --width 960 --height 960 --use-board-stackup-colors --zoom 0.5 \
               --output "output/$side.png" "$BOARD"
             test -s "output/$side.png"
           done

@@ -5,7 +5,7 @@ Nordic Power Profiler Kit II（PPK2）などの外部電流測定器を電源ラ
 
 | Top | Bottom |
 | --- | --- |
-| ![Leafony AX05B top](docs/top.png) | ![Leafony AX05B bottom](docs/bottom.png) |
+| ![Leafony AX05B top](output/top.png) | ![Leafony AX05B bottom](output/bottom.png) |
 
 ## 仕様
 
@@ -15,7 +15,7 @@ Nordic Power Profiler Kit II（PPK2）などの外部電流測定器を電源ラ
 | 用途 | Leafonyバスの電源ライン電流測定 |
 | 測定対象 | `V33`、`VBUS` |
 | バスコネクタ | Leafony Bus（F29/B29） |
-| 測定コネクタ | 1x4、2.54mmピッチ、ライトアングルピンヘッダ x 2 |
+| 測定コネクタ | 1x4、2.54mmピッチのストレートピンヘッダ x 2 |
 | 基板外形 | 20mm x 20mm |
 | 基板厚 | 0.8mm |
 | 層構成 | 2層 |
@@ -26,6 +26,7 @@ Nordic Power Profiler Kit II（PPK2）などの外部電流測定器を電源ラ
 ## 測定コネクタ
 
 `J1`が`V33`、`J2`が`VBUS`です。どちらもピン配置は同じです。
+長い端子を基板の外側に向け、短い端子を基板表面のパッドに寝かせてはんだ付けします。
 
 | ピン | J1（V33） | J2（VBUS） | 用途 |
 | --- | --- | --- | --- |
